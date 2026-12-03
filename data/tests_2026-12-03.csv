@@ -1,0 +1,57 @@
+test_start_utc,test_end_utc,model,run_utc,milestone,status,http_status,detail
+2026-12-03T17:31:48Z,2026-12-03T17:31:49Z,ARO,2026-12-02T18:00:00Z,catalogue,PRESENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:31:49Z,2026-12-03T17:31:50Z,ARO,2026-12-02T18:00:00Z,1,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:31:51Z,2026-12-03T17:31:51Z,ARO,2026-12-02T18:00:00Z,24,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:31:52Z,2026-12-03T17:31:52Z,ARO,2026-12-02T18:00:00Z,51,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:31:48Z,2026-12-03T17:31:49Z,ARO,2026-12-03T00:00:00Z,catalogue,PRESENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:31:53Z,2026-12-03T17:31:53Z,ARO,2026-12-03T00:00:00Z,1,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:31:54Z,2026-12-03T17:31:55Z,ARO,2026-12-03T00:00:00Z,24,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:31:55Z,2026-12-03T17:31:56Z,ARO,2026-12-03T00:00:00Z,51,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:31:48Z,2026-12-03T17:31:49Z,ARO,2026-12-03T03:00:00Z,catalogue,PRESENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:31:56Z,2026-12-03T17:31:57Z,ARO,2026-12-03T03:00:00Z,1,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:31:57Z,2026-12-03T17:31:58Z,ARO,2026-12-03T03:00:00Z,24,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:31:58Z,2026-12-03T17:31:59Z,ARO,2026-12-03T03:00:00Z,51,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:31:48Z,2026-12-03T17:31:49Z,ARO,2026-12-03T06:00:00Z,catalogue,PRESENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:32:00Z,2026-12-03T17:32:00Z,ARO,2026-12-03T06:00:00Z,1,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:01Z,2026-12-03T17:32:01Z,ARO,2026-12-03T06:00:00Z,24,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:02Z,2026-12-03T17:32:02Z,ARO,2026-12-03T06:00:00Z,51,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:31:48Z,2026-12-03T17:31:49Z,ARO,2026-12-03T09:00:00Z,catalogue,PRESENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:32:03Z,2026-12-03T17:32:03Z,ARO,2026-12-03T09:00:00Z,1,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:04Z,2026-12-03T17:32:04Z,ARO,2026-12-03T09:00:00Z,24,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:05Z,2026-12-03T17:32:05Z,ARO,2026-12-03T09:00:00Z,51,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:31:48Z,2026-12-03T17:31:49Z,ARO,2026-12-03T12:00:00Z,catalogue,PRESENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:32:06Z,2026-12-03T17:32:07Z,ARO,2026-12-03T12:00:00Z,1,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:07Z,2026-12-03T17:32:08Z,ARO,2026-12-03T12:00:00Z,24,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:08Z,2026-12-03T17:32:09Z,ARO,2026-12-03T12:00:00Z,51,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-02T09:00:00Z,catalogue,ABSENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-02T09:00:00Z,1,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-02T09:00:00Z,24,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-02T09:00:00Z,51,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-02T12:00:00Z,catalogue,PRESENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:32:10Z,2026-12-03T17:32:10Z,ARO-CEP,2026-12-02T12:00:00Z,1,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:11Z,2026-12-03T17:32:11Z,ARO-CEP,2026-12-02T12:00:00Z,24,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:12Z,2026-12-03T17:32:12Z,ARO-CEP,2026-12-02T12:00:00Z,51,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-02T18:00:00Z,catalogue,PRESENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:32:13Z,2026-12-03T17:32:13Z,ARO-CEP,2026-12-02T18:00:00Z,1,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:13Z,2026-12-03T17:32:14Z,ARO-CEP,2026-12-02T18:00:00Z,24,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:14Z,2026-12-03T17:32:15Z,ARO-CEP,2026-12-02T18:00:00Z,51,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T00:00:00Z,catalogue,PRESENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:32:15Z,2026-12-03T17:32:16Z,ARO-CEP,2026-12-03T00:00:00Z,1,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:16Z,2026-12-03T17:32:16Z,ARO-CEP,2026-12-03T00:00:00Z,24,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:17Z,2026-12-03T17:32:17Z,ARO-CEP,2026-12-03T00:00:00Z,51,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T03:00:00Z,catalogue,ABSENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T03:00:00Z,1,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T03:00:00Z,24,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T03:00:00Z,51,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T06:00:00Z,catalogue,PRESENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:32:18Z,2026-12-03T17:32:18Z,ARO-CEP,2026-12-03T06:00:00Z,1,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:19Z,2026-12-03T17:32:19Z,ARO-CEP,2026-12-03T06:00:00Z,24,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:20Z,2026-12-03T17:32:20Z,ARO-CEP,2026-12-03T06:00:00Z,51,PRESENT,200,"GRIB RR1h validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T09:00:00Z,catalogue,ABSENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T09:00:00Z,1,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T09:00:00Z,24,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T09:00:00Z,51,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T12:00:00Z,catalogue,ABSENT,200,"Catalogue RR1h, pas une preuve de téléchargeabilité."
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T12:00:00Z,1,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T12:00:00Z,24,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
+2026-12-03T17:32:09Z,2026-12-03T17:32:09Z,ARO-CEP,2026-12-03T12:00:00Z,51,ABSENT,200,RR1h du réseau non annoncée dans le catalogue valide.
