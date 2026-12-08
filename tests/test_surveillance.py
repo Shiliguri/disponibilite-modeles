@@ -63,6 +63,16 @@ class Surveillance(unittest.TestCase):
 
     def state(self):return {'targets':{},'observed_run_hours':{}}
 
+    def test_ifs_initial_index_with_mixed_steps(self):
+        body=index(0)+index(3,include_tp=False)
+        rows=parse_index(body,RUN,0,allow_mixed_steps=True)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]['step'],'0')
+        with self.assertRaises(ValueError):parse_index(body,RUN,0)
+        with self.assertRaises(ValueError):parse_index(index(3),RUN,0,allow_mixed_steps=True)
+        wrong_date=index(3).replace(b'20261208',b'20261207')
+        with self.assertRaises(ValueError):parse_index(index(0)+wrong_date,RUN,0,allow_mixed_steps=True)
+
     def test_config_preserves_aro_and_adds_four_cycles(self):
         config=json.loads((Path(__file__).resolve().parents[1]/'config.json').read_text())
         self.assertEqual(config['run_hours_utc'],[0,3,6,9,12,18])
