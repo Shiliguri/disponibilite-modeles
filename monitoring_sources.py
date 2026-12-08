@@ -137,17 +137,19 @@ def ifs_url(options,run,hour):
     return f'{root}/{run:%Y%m%d}/{run:%H}z/ifs/{folder}/oper/{run:%Y%m%d%H}0000-{hour}h-oper-fc{suffix}'
 
 
-def parse_index(content,run,hour):
+def parse_index(content,run,hour,allow_mixed_steps=False):
     rows=[json.loads(line) for line in content.decode('utf-8').splitlines() if line.strip()]
     if not rows:raise ValueError('Index IFS vide.')
     for row in rows:
         date=str(row.get('date',''));cycle=str(row.get('time','')).zfill(4)
-        if date!=run.strftime('%Y%m%d') or cycle!=run.strftime('%H%M') or str(row.get('step'))!=str(hour):
+        if date!=run.strftime('%Y%m%d') or cycle!=run.strftime('%H%M') or (not allow_mixed_steps and str(row.get('step'))!=str(hour)):
             raise ValueError('Réseau ou échéance différents dans l’index IFS.')
         if row.get('type')!='fc' or row.get('stream')!='oper':raise ValueError('Produit IFS différent du déterministe oper/fc.')
         if not isinstance(row.get('_offset'),int) or not isinstance(row.get('_length'),int) or row['_offset']<0 or row['_length']<=0:
             raise ValueError('Positions des messages absentes ou invalides dans l’index.')
-    return rows
+    selected=[row for row in rows if str(row.get('step'))==str(hour)]
+    if not selected:raise ValueError('Échéance demandée absente de l’index IFS.')
+    return selected
 
 
 def record_product(row,period=None,catalogue=False):
@@ -178,7 +180,7 @@ def monitor_ifs(config,state,model,options,session,now):
                 result='ABSENT';detail='Index IFS absent sur le serveur sondé (HTTP 404).'
             elif status==200 and body:
                 try:
-                    entries=parse_index(body,run,hour)
+                    entries=parse_index(body,run,hour,allow_mixed_steps=(target=='catalogue'))
                     if target=='catalogue':
                         result='PRESENT';detail='Index H+0 surface valide ; ne prouve pas la disponibilité des RR aux autres échéances.'
                     else:
