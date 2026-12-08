@@ -254,3 +254,67 @@ test_start_utc,test_end_utc,model,run_utc,milestone,status,http_status,detail
 2026-12-08T12:06:54Z,2026-12-08T12:06:55Z,IFS-0.25,2026-12-08T12:00:00Z,3,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
 2026-12-08T12:06:55Z,2026-12-08T12:06:56Z,IFS-0.25,2026-12-08T12:00:00Z,96,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
 2026-12-08T12:06:57Z,2026-12-08T12:06:58Z,IFS-0.25,2026-12-08T12:00:00Z,360,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-08T23:28:30Z,2026-12-08T23:28:31Z,ARO,2026-12-08T09:00:00Z,catalogue,PRESENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-08T23:28:32Z,2026-12-08T23:28:33Z,ARO,2026-12-08T09:00:00Z,1,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:34Z,2026-12-08T23:28:34Z,ARO,2026-12-08T09:00:00Z,24,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:35Z,2026-12-08T23:28:35Z,ARO,2026-12-08T09:00:00Z,51,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:30Z,2026-12-08T23:28:31Z,ARO,2026-12-08T12:00:00Z,catalogue,PRESENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-08T23:28:36Z,2026-12-08T23:28:36Z,ARO,2026-12-08T12:00:00Z,1,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:37Z,2026-12-08T23:28:37Z,ARO,2026-12-08T12:00:00Z,24,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:38Z,2026-12-08T23:28:38Z,ARO,2026-12-08T12:00:00Z,51,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:30Z,2026-12-08T23:28:31Z,ARO,2026-12-08T18:00:00Z,catalogue,PRESENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-08T23:28:39Z,2026-12-08T23:28:40Z,ARO,2026-12-08T18:00:00Z,1,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:40Z,2026-12-08T23:28:41Z,ARO,2026-12-08T18:00:00Z,24,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:41Z,2026-12-08T23:28:42Z,ARO,2026-12-08T18:00:00Z,51,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T03:00:00Z,catalogue,ABSENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T03:00:00Z,1,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T03:00:00Z,24,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T03:00:00Z,51,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T06:00:00Z,catalogue,PRESENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-08T23:28:43Z,2026-12-08T23:28:43Z,ARO-CEP,2026-12-08T06:00:00Z,1,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:44Z,2026-12-08T23:28:44Z,ARO-CEP,2026-12-08T06:00:00Z,24,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:45Z,2026-12-08T23:28:45Z,ARO-CEP,2026-12-08T06:00:00Z,51,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T09:00:00Z,catalogue,ABSENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T09:00:00Z,1,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T09:00:00Z,24,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T09:00:00Z,51,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T12:00:00Z,catalogue,PRESENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-08T23:28:46Z,2026-12-08T23:28:46Z,ARO-CEP,2026-12-08T12:00:00Z,1,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:47Z,2026-12-08T23:28:47Z,ARO-CEP,2026-12-08T12:00:00Z,24,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:48Z,2026-12-08T23:28:48Z,ARO-CEP,2026-12-08T12:00:00Z,51,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T18:00:00Z,catalogue,ABSENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T18:00:00Z,1,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T18:00:00Z,24,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-08T23:28:42Z,2026-12-08T23:28:42Z,ARO-CEP,2026-12-08T18:00:00Z,51,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-08T23:28:48Z,2026-12-08T23:28:48Z,ARP,2026-12-08T12:00:00Z,catalogue,PRESENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-08T23:28:54Z,2026-12-08T23:28:54Z,ARP,2026-12-08T12:00:00Z,1,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:55Z,2026-12-08T23:28:55Z,ARP,2026-12-08T12:00:00Z,48,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:55Z,2026-12-08T23:28:56Z,ARP,2026-12-08T12:00:00Z,114,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:48Z,2026-12-08T23:28:48Z,ARP,2026-12-08T18:00:00Z,catalogue,PRESENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-08T23:28:57Z,2026-12-08T23:28:57Z,ARP,2026-12-08T18:00:00Z,1,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:58Z,2026-12-08T23:28:58Z,ARP,2026-12-08T18:00:00Z,48,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:28:59Z,2026-12-08T23:28:59Z,ARP,2026-12-08T18:00:00Z,102,PRESENT,200,"GRIB de précipitations validé : réseau, échéance, intervalle, domaine et valeurs."
+2026-12-08T23:29:00Z,2026-12-08T23:29:01Z,IFS-0.1,2026-12-08T06:00:00Z,catalogue,PRESENT,200,Index H+0 surface valide ; ne prouve pas la disponibilité des RR aux autres échéances.
+2026-12-08T23:29:01Z,2026-12-08T23:29:02Z,IFS-0.1,2026-12-08T06:00:00Z,3,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:03Z,2026-12-08T23:29:04Z,IFS-0.1,2026-12-08T06:00:00Z,96,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:05Z,2026-12-08T23:29:06Z,IFS-0.1,2026-12-08T06:00:00Z,144,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:07Z,2026-12-08T23:29:07Z,IFS-0.1,2026-12-08T12:00:00Z,catalogue,PRESENT,200,Index H+0 surface valide ; ne prouve pas la disponibilité des RR aux autres échéances.
+2026-12-08T23:29:08Z,2026-12-08T23:29:08Z,IFS-0.1,2026-12-08T12:00:00Z,3,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:09Z,2026-12-08T23:29:10Z,IFS-0.1,2026-12-08T12:00:00Z,96,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:11Z,2026-12-08T23:29:12Z,IFS-0.1,2026-12-08T12:00:00Z,360,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:13Z,2026-12-08T23:29:13Z,IFS-0.1,2026-12-08T18:00:00Z,catalogue,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-08T23:29:13Z,2026-12-08T23:29:14Z,IFS-0.1,2026-12-08T18:00:00Z,3,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-08T23:29:15Z,2026-12-08T23:29:15Z,IFS-0.1,2026-12-08T18:00:00Z,96,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-08T23:29:16Z,2026-12-08T23:29:18Z,IFS-0.1,2026-12-08T18:00:00Z,144,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-08T23:29:18Z,2026-12-08T23:29:19Z,IFS-0.25,2026-12-08T06:00:00Z,catalogue,PRESENT,200,Index H+0 surface valide ; ne prouve pas la disponibilité des RR aux autres échéances.
+2026-12-08T23:29:19Z,2026-12-08T23:29:20Z,IFS-0.25,2026-12-08T06:00:00Z,3,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:21Z,2026-12-08T23:29:21Z,IFS-0.25,2026-12-08T06:00:00Z,96,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:22Z,2026-12-08T23:29:22Z,IFS-0.25,2026-12-08T06:00:00Z,144,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:23Z,2026-12-08T23:29:23Z,IFS-0.25,2026-12-08T12:00:00Z,catalogue,PRESENT,200,Index H+0 surface valide ; ne prouve pas la disponibilité des RR aux autres échéances.
+2026-12-08T23:29:24Z,2026-12-08T23:29:24Z,IFS-0.25,2026-12-08T12:00:00Z,3,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:25Z,2026-12-08T23:29:25Z,IFS-0.25,2026-12-08T12:00:00Z,96,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:26Z,2026-12-08T23:29:26Z,IFS-0.25,2026-12-08T12:00:00Z,360,PRESENT,206,"GRIB tp validé : réseau, échéance, cumul natif, domaine et valeurs."
+2026-12-08T23:29:27Z,2026-12-08T23:29:28Z,IFS-0.25,2026-12-08T18:00:00Z,catalogue,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-08T23:29:28Z,2026-12-08T23:29:29Z,IFS-0.25,2026-12-08T18:00:00Z,3,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-08T23:29:29Z,2026-12-08T23:29:30Z,IFS-0.25,2026-12-08T18:00:00Z,96,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-08T23:29:31Z,2026-12-08T23:29:32Z,IFS-0.25,2026-12-08T18:00:00Z,144,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
