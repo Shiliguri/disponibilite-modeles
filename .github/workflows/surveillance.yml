@@ -1,4 +1,4 @@
-name: Disponibilite ARO et ARO-CEP
+name: Disponibilite ARO ARO-CEP ARP et IFS
 on:
   schedule:
     - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
@@ -7,6 +7,11 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/surveillance.yml'
+      - 'surveiller_modeles.py'
+      - 'monitoring_sources.py'
+      - 'config.json'
+      - 'requirements.txt'
+      - 'tests/**'
 permissions:
   contents: write
 concurrency:
@@ -30,9 +35,12 @@ jobs:
           cache: pip
       - name: Installer les dependances
         run: python -m pip install -r requirements.txt
-      - name: Sonder les RR1h
+      - name: Verifier les tests
+        run: python -m unittest discover -s tests -v
+      - name: Sonder les precipitations
         env:
           METEOFRANCE_API_KEY: ${{ secrets.METEOFRANCE_API_KEY }}
+          METEOFRANCE_ARPEGE_API_KEY: ${{ secrets.METEOFRANCE_ARPEGE_API_KEY }}
         run: python surveiller_modeles.py
       - name: Conserver les observations dans le depot
         if: always()
@@ -43,6 +51,7 @@ jobs:
           git add data/
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Mesures de disponibilite des modeles'
+          git pull --rebase origin "$GITHUB_REF_NAME"
           git push
       - name: Fournir le rapport telechargeable
         if: always()
