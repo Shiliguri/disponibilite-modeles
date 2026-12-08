@@ -26,6 +26,79 @@
     },
     "ARO-CEP": {
       "wcs_url": "https://public-api.meteofrance.fr/public/arome/1.0/wcs/MF-NWP-HIGHRES-AROMEIFS-0025-FRANCE-WCS"
+    },
+    "ARP": {
+      "provider": "arpege",
+      "wcs_url": "https://public-api.meteofrance.fr/public/arpege/1.0/wcs/MF-NWP-GLOBAL-ARPEGE-005-EURAT-WCS",
+      "run_hours_utc": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "milestones_hours": [
+        1,
+        48,
+        "max"
+      ],
+      "api_key_env": "METEOFRANCE_ARPEGE_API_KEY",
+      "api_key_fallback_env": "METEOFRANCE_API_KEY"
+    },
+    "IFS-0.1": {
+      "provider": "ifs",
+      "grid": "0.1",
+      "base_url": "https://data.ecmwf.int/forecasts",
+      "run_hours_utc": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "milestones_hours": [
+        3,
+        96,
+        "max"
+      ],
+      "bbox": [
+        1.45,
+        1.8,
+        42.85,
+        43.1
+      ],
+      "max_step_by_run": {
+        "00": 360,
+        "06": 144,
+        "12": 360,
+        "18": 144
+      }
+    },
+    "IFS-0.25": {
+      "provider": "ifs",
+      "grid": "0.25",
+      "base_url": "https://data.ecmwf.int/forecasts",
+      "run_hours_utc": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "milestones_hours": [
+        3,
+        96,
+        "max"
+      ],
+      "bbox": [
+        1.45,
+        1.8,
+        42.85,
+        43.1
+      ],
+      "max_step_by_run": {
+        "00": 360,
+        "06": 144,
+        "12": 360,
+        "18": 144
+      }
     }
   }
 }
