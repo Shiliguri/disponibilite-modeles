@@ -29,6 +29,8 @@ jobs:
           echo "Evenement GitHub : $EVENT_NAME"
           date -u '+Depart reel : %Y-%m-%d %H:%M:%S UTC'
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
