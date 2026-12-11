@@ -3209,3 +3209,38 @@ test_start_utc,test_end_utc,model,run_utc,milestone,status,http_status,detail
 2026-12-11T08:12:17Z,2026-12-11T08:12:18Z,IFS-0.25,2026-12-11T06:00:00Z,3,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
 2026-12-11T08:12:19Z,2026-12-11T08:12:21Z,IFS-0.25,2026-12-11T06:00:00Z,96,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
 2026-12-11T08:12:22Z,2026-12-11T08:12:23Z,IFS-0.25,2026-12-11T06:00:00Z,144,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:15:44Z,2026-12-11T08:15:45Z,ARO,2026-12-11T06:00:00Z,catalogue,ABSENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-11T08:15:44Z,2026-12-11T08:15:45Z,ARO,2026-12-11T06:00:00Z,1,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:44Z,2026-12-11T08:15:45Z,ARO,2026-12-11T06:00:00Z,24,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:44Z,2026-12-11T08:15:45Z,ARO,2026-12-11T06:00:00Z,51,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-10T03:00:00Z,catalogue,ABSENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-10T03:00:00Z,1,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-10T03:00:00Z,24,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-10T03:00:00Z,51,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-10T09:00:00Z,catalogue,ABSENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-10T09:00:00Z,1,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-10T09:00:00Z,24,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-10T09:00:00Z,51,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-11T03:00:00Z,catalogue,ABSENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-11T03:00:00Z,1,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-11T03:00:00Z,24,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-11T03:00:00Z,51,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-11T06:00:00Z,catalogue,ABSENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-11T06:00:00Z,1,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-11T06:00:00Z,24,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:45Z,2026-12-11T08:15:46Z,ARO-CEP,2026-12-11T06:00:00Z,51,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:46Z,2026-12-11T08:15:46Z,ARP,2026-12-11T06:00:00Z,catalogue,ABSENT,200,"Catalogue de précipitations, pas une preuve de téléchargeabilité."
+2026-12-11T08:15:46Z,2026-12-11T08:15:46Z,ARP,2026-12-11T06:00:00Z,1,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:46Z,2026-12-11T08:15:46Z,ARP,2026-12-11T06:00:00Z,48,ABSENT,200,Précipitations du réseau non annoncées dans le catalogue valide.
+2026-12-11T08:15:51Z,2026-12-11T08:16:06Z,IFS-0.1,2026-12-11T00:00:00Z,catalogue,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:16:07Z,2026-12-11T08:16:23Z,IFS-0.1,2026-12-11T00:00:00Z,3,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:16:24Z,2026-12-11T08:16:30Z,IFS-0.1,2026-12-11T00:00:00Z,96,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:16:31Z,2026-12-11T08:16:33Z,IFS-0.1,2026-12-11T00:00:00Z,360,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:16:34Z,2026-12-11T08:16:36Z,IFS-0.1,2026-12-11T06:00:00Z,catalogue,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:16:36Z,2026-12-11T08:16:41Z,IFS-0.1,2026-12-11T06:00:00Z,3,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:16:42Z,2026-12-11T08:16:42Z,IFS-0.1,2026-12-11T06:00:00Z,96,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:16:43Z,2026-12-11T08:16:45Z,IFS-0.1,2026-12-11T06:00:00Z,144,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:16:46Z,2026-12-11T08:16:47Z,IFS-0.25,2026-12-11T06:00:00Z,catalogue,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:16:48Z,2026-12-11T08:16:51Z,IFS-0.25,2026-12-11T06:00:00Z,3,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:16:52Z,2026-12-11T08:16:53Z,IFS-0.25,2026-12-11T06:00:00Z,96,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
+2026-12-11T08:16:54Z,2026-12-11T08:16:54Z,IFS-0.25,2026-12-11T06:00:00Z,144,ABSENT,404,Index IFS absent sur le serveur sondé (HTTP 404).
