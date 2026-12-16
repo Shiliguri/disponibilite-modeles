@@ -42543,9 +42543,9 @@
       "milestone": "catalogue",
       "first_test": "2026-12-16T03:01:11Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARO-CEP|2026-12-16T03:00:00Z|1": {
@@ -42554,9 +42554,9 @@
       "milestone": 1,
       "first_test": "2026-12-16T03:01:11Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARO-CEP|2026-12-16T03:00:00Z|24": {
@@ -42565,9 +42565,9 @@
       "milestone": 24,
       "first_test": "2026-12-16T03:01:11Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARO-CEP|2026-12-16T03:00:00Z|51": {
@@ -42576,9 +42576,9 @@
       "milestone": 51,
       "first_test": "2026-12-16T03:01:11Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARP|2026-12-16T00:00:00Z|28": {
@@ -42940,9 +42940,9 @@
       "milestone": "catalogue",
       "first_test": "2026-12-16T09:01:11Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARO-CEP|2026-12-16T09:00:00Z|1": {
@@ -42951,9 +42951,9 @@
       "milestone": 1,
       "first_test": "2026-12-16T09:01:11Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARO-CEP|2026-12-16T09:00:00Z|24": {
@@ -42962,9 +42962,9 @@
       "milestone": 24,
       "first_test": "2026-12-16T09:01:11Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARO-CEP|2026-12-16T09:00:00Z|51": {
@@ -42973,9 +42973,9 @@
       "milestone": 51,
       "first_test": "2026-12-16T09:01:11Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARP|2026-12-16T06:00:00Z|3": {
@@ -43256,45 +43256,49 @@
       "run": "2026-12-16T12:00:00Z",
       "milestone": "catalogue",
       "first_test": "2026-12-16T12:01:28Z",
-      "first_present": null,
+      "first_present": "2026-12-16T21:35:53Z",
       "last_absent": "2026-12-16T21:31:16Z",
-      "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:17Z",
-      "precision_min": null
+      "last_status": "PRESENT",
+      "last_test": "2026-12-16T21:35:53Z",
+      "precision_min": 4.616666666666666,
+      "product": "Index H+0 surface"
     },
     "IFS-0.1|2026-12-16T12:00:00Z|3": {
       "model": "IFS-0.1",
       "run": "2026-12-16T12:00:00Z",
       "milestone": 3,
       "first_test": "2026-12-16T12:01:34Z",
-      "first_present": null,
+      "first_present": "2026-12-16T21:35:55Z",
       "last_absent": "2026-12-16T21:31:18Z",
-      "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:19Z",
-      "precision_min": null
+      "last_status": "PRESENT",
+      "last_test": "2026-12-16T21:35:55Z",
+      "precision_min": 4.616666666666666,
+      "product": "Précipitations H+0–H+3 (3 h)"
     },
     "IFS-0.1|2026-12-16T12:00:00Z|96": {
       "model": "IFS-0.1",
       "run": "2026-12-16T12:00:00Z",
       "milestone": 96,
       "first_test": "2026-12-16T12:01:36Z",
-      "first_present": null,
+      "first_present": "2026-12-16T21:35:58Z",
       "last_absent": "2026-12-16T21:31:19Z",
-      "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:20Z",
-      "precision_min": null
+      "last_status": "PRESENT",
+      "last_test": "2026-12-16T21:35:58Z",
+      "precision_min": 4.65,
+      "product": "Précipitations H+0–H+96 (96 h)"
     },
     "IFS-0.1|2026-12-16T12:00:00Z|360": {
       "model": "IFS-0.1",
       "run": "2026-12-16T12:00:00Z",
       "milestone": 360,
       "first_test": "2026-12-16T12:01:37Z",
-      "first_present": null,
+      "first_present": "2026-12-16T21:36:00Z",
       "last_absent": "2026-12-16T21:31:21Z",
-      "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:21Z",
-      "precision_min": null,
-      "is_maximum": true
+      "last_status": "PRESENT",
+      "last_test": "2026-12-16T21:36:00Z",
+      "precision_min": 4.65,
+      "is_maximum": true,
+      "product": "Précipitations H+0–H+360 (360 h)"
     },
     "IFS-0.25|2026-12-16T12:00:00Z|catalogue": {
       "model": "IFS-0.25",
@@ -43512,9 +43516,9 @@
       "milestone": "catalogue",
       "first_test": "2026-12-16T18:01:18Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:09Z",
+      "last_absent": "2026-12-16T21:35:45Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:10Z",
+      "last_test": "2026-12-16T21:35:46Z",
       "precision_min": null
     },
     "ARO|2026-12-16T18:00:00Z|1": {
@@ -43523,9 +43527,9 @@
       "milestone": 1,
       "first_test": "2026-12-16T18:01:18Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:09Z",
+      "last_absent": "2026-12-16T21:35:45Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:10Z",
+      "last_test": "2026-12-16T21:35:46Z",
       "precision_min": null
     },
     "ARO|2026-12-16T18:00:00Z|24": {
@@ -43534,9 +43538,9 @@
       "milestone": 24,
       "first_test": "2026-12-16T18:01:18Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:09Z",
+      "last_absent": "2026-12-16T21:35:45Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:10Z",
+      "last_test": "2026-12-16T21:35:46Z",
       "precision_min": null
     },
     "ARO|2026-12-16T18:00:00Z|51": {
@@ -43545,9 +43549,9 @@
       "milestone": 51,
       "first_test": "2026-12-16T18:01:18Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:09Z",
+      "last_absent": "2026-12-16T21:35:45Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:10Z",
+      "last_test": "2026-12-16T21:35:46Z",
       "precision_min": null
     },
     "ARO-CEP|2026-12-16T18:00:00Z|catalogue": {
@@ -43556,9 +43560,9 @@
       "milestone": "catalogue",
       "first_test": "2026-12-16T18:01:19Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARO-CEP|2026-12-16T18:00:00Z|1": {
@@ -43567,9 +43571,9 @@
       "milestone": 1,
       "first_test": "2026-12-16T18:01:19Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARO-CEP|2026-12-16T18:00:00Z|24": {
@@ -43578,9 +43582,9 @@
       "milestone": 24,
       "first_test": "2026-12-16T18:01:19Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARO-CEP|2026-12-16T18:00:00Z|51": {
@@ -43589,9 +43593,9 @@
       "milestone": 51,
       "first_test": "2026-12-16T18:01:19Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:10Z",
+      "last_absent": "2026-12-16T21:35:46Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARP|2026-12-16T18:00:00Z|catalogue": {
@@ -43600,9 +43604,9 @@
       "milestone": "catalogue",
       "first_test": "2026-12-16T18:01:20Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:11Z",
+      "last_absent": "2026-12-16T21:35:47Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null,
       "product": "Catalogue des précipitations"
     },
@@ -43612,9 +43616,9 @@
       "milestone": 1,
       "first_test": "2026-12-16T18:01:20Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:11Z",
+      "last_absent": "2026-12-16T21:35:47Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "ARP|2026-12-16T18:00:00Z|48": {
@@ -43623,9 +43627,9 @@
       "milestone": 48,
       "first_test": "2026-12-16T18:01:20Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:11Z",
+      "last_absent": "2026-12-16T21:35:47Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:11Z",
+      "last_test": "2026-12-16T21:35:47Z",
       "precision_min": null
     },
     "IFS-0.1|2026-12-16T18:00:00Z|catalogue": {
@@ -43634,9 +43638,9 @@
       "milestone": "catalogue",
       "first_test": "2026-12-16T18:01:35Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:22Z",
+      "last_absent": "2026-12-16T21:36:01Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:23Z",
+      "last_test": "2026-12-16T21:36:01Z",
       "precision_min": null
     },
     "IFS-0.1|2026-12-16T18:00:00Z|3": {
@@ -43645,9 +43649,9 @@
       "milestone": 3,
       "first_test": "2026-12-16T18:01:38Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:23Z",
+      "last_absent": "2026-12-16T21:36:02Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:24Z",
+      "last_test": "2026-12-16T21:36:03Z",
       "precision_min": null
     },
     "IFS-0.1|2026-12-16T18:00:00Z|96": {
@@ -43656,9 +43660,9 @@
       "milestone": 96,
       "first_test": "2026-12-16T18:01:40Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:25Z",
+      "last_absent": "2026-12-16T21:36:03Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:25Z",
+      "last_test": "2026-12-16T21:36:04Z",
       "precision_min": null
     },
     "IFS-0.1|2026-12-16T18:00:00Z|144": {
@@ -43667,9 +43671,9 @@
       "milestone": 144,
       "first_test": "2026-12-16T18:01:42Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:26Z",
+      "last_absent": "2026-12-16T21:36:05Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:27Z",
+      "last_test": "2026-12-16T21:36:05Z",
       "precision_min": null,
       "is_maximum": true
     },
@@ -43679,9 +43683,9 @@
       "milestone": "catalogue",
       "first_test": "2026-12-16T18:01:52Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:28Z",
+      "last_absent": "2026-12-16T21:36:06Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:28Z",
+      "last_test": "2026-12-16T21:36:07Z",
       "precision_min": null
     },
     "IFS-0.25|2026-12-16T18:00:00Z|3": {
@@ -43690,9 +43694,9 @@
       "milestone": 3,
       "first_test": "2026-12-16T18:01:53Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:29Z",
+      "last_absent": "2026-12-16T21:36:07Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:30Z",
+      "last_test": "2026-12-16T21:36:08Z",
       "precision_min": null
     },
     "IFS-0.25|2026-12-16T18:00:00Z|96": {
@@ -43701,9 +43705,9 @@
       "milestone": 96,
       "first_test": "2026-12-16T18:01:55Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:30Z",
+      "last_absent": "2026-12-16T21:36:09Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:31Z",
+      "last_test": "2026-12-16T21:36:09Z",
       "precision_min": null
     },
     "IFS-0.25|2026-12-16T18:00:00Z|144": {
@@ -43712,9 +43716,9 @@
       "milestone": 144,
       "first_test": "2026-12-16T18:01:56Z",
       "first_present": null,
-      "last_absent": "2026-12-16T21:31:32Z",
+      "last_absent": "2026-12-16T21:36:10Z",
       "last_status": "ABSENT",
-      "last_test": "2026-12-16T21:31:32Z",
+      "last_test": "2026-12-16T21:36:11Z",
       "precision_min": null,
       "is_maximum": true
     }
@@ -43755,7 +43759,7 @@
       18
     ]
   },
-  "last_cycle": "2026-12-16T21:31:32Z",
+  "last_cycle": "2026-12-16T21:36:11Z",
   "max_steps": {
     "ARP|2026-12-07T00:00:00Z": 102,
     "ARP|2026-12-07T06:00:00Z": 102,
